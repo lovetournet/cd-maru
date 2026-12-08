@@ -1,4 +1,2 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://cd-maru.com/sitemap.xml
+User-agent: Yeti
+Allow:/
